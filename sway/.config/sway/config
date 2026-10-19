@@ -30,7 +30,7 @@ output eDP-1 mode 2560x1600@60Hz scale 1.3
 
 input "type:keyboard" {
 	xkb_layout "us,il"
-	xkb_options "grp:caps_toggle"
+	xkb_options "grp:alt_shift_toggle"
 }
 
 bindsym $mod+d exec $scripts/menu.sh
@@ -41,7 +41,7 @@ bindsym $mod+Shift+y exec $scripts/profile_menu.sh
 # This forces the bemenu window to be centered and floating if the flag fails
 
 # Start Bar
-bar { swaybar_command waybar }
+# bar { swaybar_command waybar }
 
 exec waybar
 
