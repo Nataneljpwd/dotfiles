@@ -14,9 +14,10 @@ window#waybar {
 /* Individual Floating Pills */
 #workspaces,
 #clock,
-#custom-network,
-#custom-bluetooth,
 #battery,
+#memory,
+#cpu,
+#network,
 #tray {
     background-color: #1a1b26;
     color: #c0caf5;
