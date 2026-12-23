@@ -41,7 +41,7 @@ bindsym $mod+Shift+y exec $scripts/profile_menu.sh
 # This forces the bemenu window to be centered and floating if the flag fails
 
 # Start Bar
-bar { swaybar_command waybar }
+# bar { swaybar_command waybar }
 
 exec waybar
 

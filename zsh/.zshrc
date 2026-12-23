@@ -138,3 +138,7 @@ eval "$(zoxide init --cmd cd zsh)"
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 export PATH="${PATH}:${HOME}/.local/bin/"
+
+# >>> Codex installer >>>
+export PATH="/home/narrly/.local/bin:$PATH"
+# <<< Codex installer <<<
